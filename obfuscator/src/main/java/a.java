@@ -1,0 +1,1 @@
+public class a{private int b;public a(int b){this.b=b;}static void main(){int c=5;System.out.println("Hello "+c);}}
